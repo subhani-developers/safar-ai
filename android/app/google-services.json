@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1090417335004",
+    "firebase_url": "https://alisubhani0313-default-rtdb.firebaseio.com",
+    "project_id": "alisubhani0313",
+    "storage_bucket": "alisubhani0313.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090417335004:android:d6a4b1016e1c8b450bb219",
+        "android_client_info": {
+          "package_name": "com.subhani.safarai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7mOmKuOga9BRwwUa54DmSO8J7YBUd1QU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

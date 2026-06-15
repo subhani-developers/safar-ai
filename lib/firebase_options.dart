@@ -53,11 +53,15 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions android = FirebaseOptions(
+
+  //TODO It is blocking Git push
+  /*static const FirebaseOptions android = FirebaseOptions(
+
+
     apiKey: 'AIzaSyA7mOmKuOga9BRwwUa54DmSO8J7YBUd1QU',
     appId: '1:1090417335004:android:d6a4b1016e1c8b450bb219',
     messagingSenderId: '1090417335004',
     projectId: 'alisubhani0313',
     storageBucket: 'alisubhani0313.firebasestorage.app',
-  );
+  );*/
 }

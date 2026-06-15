@@ -6,7 +6,8 @@ class ApiKeyService {
 
   static String get geminiApiKey {
 
-    const key = 'AQ.Ab8RN6ICXN3-AfFQRtmw7RV3qL-mnY3WDbeCXicMnbDDK3RqSA';
+    //TODO fetch this key Environment variables.
+    const key = 'API KEY';
 
     return key;
   }
